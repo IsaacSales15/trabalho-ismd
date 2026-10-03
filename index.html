@@ -3,20 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Título do Trabalho</title>
+    <title>Atividade 3 - ISMD: Princípios de Design Gráfico</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
         <div class="container header-content">
-            <h1>Projeto UI/UX</h1>
+            <div class="logo">
+                <h1>ISMD <span>Audit</span></h1>
+            </div>
             <nav>
                 <ul>
-                    <li><a href="#introducao">Seção 1</a></li>
-                    <li><a href="#estudo-de-caso">Seção 2</a></li>
-                    <li><a href="#problemas">Seção 3</a></li>
-                    <li><a href="#solucoes">Seção 4</a></li>
+                    <li><a href="#introducao">Introdução</a></li>
+                    <li><a href="#estudo-de-caso">O Caso</a></li>
+                    <li><a href="#analise" class="btn-primary">Análise e Correções</a></li>
                 </ul>
             </nav>
         </div>
@@ -25,61 +26,126 @@
     <main>
         <section id="introducao" class="hero">
             <div class="container">
-                <h2>Algum texto bem interessante</h2>
-                <p>Explicação do projeto e seu objetivo.</p>
+                <span class="tag">Introdução a Sistemas e Mídias</span>
+                <h2>Análise Crítica de Interface</h2>
+                <p>Este website foi desenvolvido para a Atividade 3 da disciplina Introdução a Sistemas e Mídias Digitais. O objetivo é analisar uma interface digital real à luz dos quatro princípios fundamentais do design gráfico: Proximidade, Alinhamento, Contraste e Repetição, apontando falhas e propondo soluções fundamentadas.</p>
             </div>
         </section>
         
         <section id="estudo-de-caso" class="section light-bg">
             <div class="container">
-                <h2>O Objeto de Estudo</h2>
-                <p class="section-desc">Abaixo está a interface escolhida.</p>
-                
-                <div class="placeholder-box">
-                    <p>[ Espaço para a imagem ou print do site original ]</p>
+                <div class="section-header">
+                    <h2>O Objeto de Estudo: Wikipédia</h2>
+                    <p class="section-desc">Para esta análise, selecionámos a página principal da Wikipédia. Sendo um dos sites mais acedidos do mundo, a sua densidade de informação gera desafios visuais interessantes.</p>
+                </div>
+
+                <div class="image-gallery">
+                    <div class="img-wrapper">
+                        <img src="images/imagem1.jpeg" alt="Página Principal da Wikipédia - Topo" class="case-img">
+                        <span class="img-caption">Visão Superior da Interface</span>
+                    </div>
+                    <div class="img-wrapper">
+                        <img src="images/imagem2.jpeg" alt="Página Principal da Wikipédia - Fundo" class="case-img">
+                        <span class="img-caption">Seções Inferiores da Interface</span>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section id="problemas" class="section">
+        <section id="analise" class="section">
             <div class="container">
-                <h2>Principais Violações</h2>
+                <div class="section-header">
+                    <h2>Aplicação dos 4 Princípios</h2>
+                    <p class="section-desc">Identificação dos problemas na interface e as respetivas propostas de correção para aprimorar a Experiência do Utilizador (UX).</p>
+                </div>
+                
                 <div class="grid-cards">
                     <div class="card">
-                        <h3>1. Violação</h3>
-                        <p>[ Descreva aqui como o site original faz. ]</p>
+                        <div class="card-header">
+                            <span class="number">01</span>
+                            <h3>Proximidade</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="audit-block problem">
+                                <h4>Problema Identificado</h4>
+                                <p>Problema</p>
+                            </div>
+                            <div class="audit-block solution">
+                                <h4>Nossa Proposta</h4>
+                                <p>Proposta</p>
+                            </div>
+                        </div>
                     </div>
+
                     <div class="card">
-                        <h3>2. Violação</h3>
-                        <p>[ Descreva aqui como o site original faz. ]</p>
+                        <div class="card-header">
+                            <span class="number">02</span>
+                            <h3>Alinhamento</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="audit-block problem">
+                                <h4>Problema Identificado</h4>
+                                <p>Problema</p>
+                            </div>
+                            <div class="audit-block solution">
+                                <h4>Nossa Proposta</h4>
+                                <p>Proposta</p>
+                            </div>
+                        </div>
                     </div>
+
                     <div class="card">
-                        <h3>3. Violação</h3>
-                        <p>[ Descreva aqui como o site original faz. ]</p>
+                        <div class="card-header">
+                            <span class="number">03</span>
+                            <h3>Contraste</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="audit-block problem">
+                                <h4>Problema Identificado</h4>
+                                <p>Problema</p>
+                            </div>
+                            <div class="audit-block solution">
+                                <h4>Nossa Proposta</h4>
+                                <p>Proposta</p>
+                            </div>
+                        </div>
                     </div>
+                    
                     <div class="card">
-                        <h3>4. Violação</h3>
-                        <p>[ Descreva aqui como o site original faz. ]</p>
+                        <div class="card-header">
+                            <span class="number">04</span>
+                            <h3>Repetição</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="audit-block problem">
+                                <h4>Problema Identificado</h4>
+                                <p>Problema</p>
+                            </div>
+                            <div class="audit-block solution">
+                                <h4>Nossa Proposta</h4>
+                                <p>Proposta</p>
+                            </div>
+                        </div>
                     </div>
-                </div>
-            </div>
-        </section>
-        
-        <section id="solucoes" class="section light-bg">
-            <div class="container">
-                <h2>A Nossa Proposta</h2>
-                <p class="section-desc">Como o design deveria ser para garantir uma boa experiência ao usuário (UX).</p>
-                
-                <div class="placeholder-box tall">
-                    <p>[ Espaço para a imagem do Mockup / Novo Design criado por você ]</p>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2026 Trabalho Acadêmico - [Nome da Equipe]</p>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p class="university">Universidade Federal do Ceará (UFC)</p>
+                <p class="course">Disciplina: Introdução a Sistemas e Mídias Digitais</p>
+            </div>
+            <div class="team-info">
+                <p><strong>Desenvolvido por:</strong></p>
+                <p>Isaac Sales (602429)</p>
+                <p>Guilherme Stelmanno (601938)</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 - Trabalho Acadêmico</p>
         </div>
     </footer>
     <script src="script.js"></script>
