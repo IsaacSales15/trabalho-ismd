@@ -1,5 +1,4 @@
 :root {
-    /* Paleta de Cores UFC refinada para Web Moderna */
     --primary-color: #00539F;
     --primary-hover: #003975;
     --accent-color: #F2A900;
@@ -17,6 +16,11 @@
     --bg-main: #f8fafc;
     --bg-light: #ffffff;
     --border-color: #e2e8f0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
 }
 
 * {
@@ -310,6 +314,12 @@ nav a:hover {
     color: var(--solution-text);
 }
 
+.proposta-container {
+    margin-top: 6rem;
+    padding-top: 5rem;
+    border-top: 1px solid var(--border-color);
+}
+
 footer {
     background-color: #0f172a; 
     color: #e2e8f0;
@@ -362,6 +372,10 @@ footer {
     
     .img-wrapper {
         width: 48%;
+    }
+    .proposta-container .img-wrapper {
+        width: 80%;
+        margin: 0 auto;
     }
 }
 
